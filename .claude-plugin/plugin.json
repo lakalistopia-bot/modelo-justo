@@ -1,0 +1,6 @@
+{
+  "name": "modelo-justo",
+  "version": "1.0.0",
+  "description": "Sugiere Haiku, Sonnet u Opus según la tarea que pides.",
+  "author": { "name": "La Kalistopia" }
+}

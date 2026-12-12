@@ -1,0 +1,11 @@
+{
+  "name": "kalistopia",
+  "owner": { "name": "La Kalistopia" },
+  "plugins": [
+    {
+      "name": "modelo-justo",
+      "source": "./",
+      "description": "Sugiere Haiku, Sonnet u Opus según la tarea que pides."
+    }
+  ]
+}
